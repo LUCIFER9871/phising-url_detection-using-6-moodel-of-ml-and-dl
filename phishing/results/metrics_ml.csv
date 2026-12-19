@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,AUC_ROC,AUC_PR,MCC,Train_Time_s
+XGBoost,1.0,1.0,1.0,1.0,1.0,1.0,1.0,15.0
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,21.3
+LightGBM,1.0,1.0,1.0,1.0,1.0,1.0,1.0,11.7
